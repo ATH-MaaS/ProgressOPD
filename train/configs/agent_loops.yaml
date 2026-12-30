@@ -1,0 +1,2 @@
+- name: online_tool_agent
+  _target_: agent_loop_online.OnlineToolAgentLoop

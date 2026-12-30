@@ -1,0 +1,13 @@
+{
+  "evaluation": {
+    "base_url": "",
+    "api_key": "",
+    "model": "qwen3.7-plus"
+  },
+  "web_tools": {
+    "serper_api_key": "",
+    "firecrawl_api_key": "",
+    "firecrawl_scrape_url": "https://api.firecrawl.dev/v1/scrape",
+    "scrape_timeout": 200
+  }
+}

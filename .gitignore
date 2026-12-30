@@ -1,0 +1,42 @@
+# Local credentials and overrides
+.env
+.env.*
+!.env.example
+.eval_env
+.eval_env.*
+.wandb_env
+.wandb_env.*
+/eval/prompt_append.txt
+*.pem
+*.key
+*.p12
+*.pfx
+/eval/config/*.local.json
+
+# Local inputs, generated data and logs
+/data/
+/models/
+/eval/data/
+/eval/cache/
+/eval/outputs*/
+/outputs*/
+/search_cache/
+/work/
+/multirun/
+/checkpoints/
+/wandb/
+*.log
+*.parquet
+*.safetensors
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.jsonl
+
+# Python tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store

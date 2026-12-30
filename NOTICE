@@ -1,0 +1,32 @@
+ProgressOPD
+Copyright 2026 Alibaba Group
+
+Licensed under the Apache License, Version 2.0.
+See LICENSE for details.
+
+Third-Party Notices
+-------------------
+
+verl
+https://github.com/verl-project/verl
+Copyright 2023-2024 Bytedance Ltd. and/or its affiliates
+Licensed under the Apache License, Version 2.0.
+The vendored copy of verl 0.9.0.dev includes changes by the ProgressOPD
+project in the following files under verl/
+
+    verl/experimental/agent_loop/agent_loop.py
+    verl/models/transformers/qwen3_5.py
+    verl/trainer/distillation/losses.py
+    verl/trainer/distillation/teacher_scoring.py
+    verl/trainer/ppo/padding_utils.py
+    verl/trainer/ppo/v1/trainer_base.py
+    verl/utils/distributed.py
+    verl/workers/engine/fsdp/transformer_impl.py
+    verl/workers/engine_workers.py
+
+OmniGAIA
+https://github.com/RUC-NLPIR/OmniGAIA
+Copyright (c) 2026 Xiaoxi Li
+Licensed under the MIT License.
+Includes modifications by the ProgressOPD project.
+See eval/LICENSE for details.
